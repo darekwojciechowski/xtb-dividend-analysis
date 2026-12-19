@@ -1850,14 +1850,14 @@ et-xmlfile = "*"
 
 [[package]]
 name = "packaging"
-version = "26.2"
+version = "26.4"
 description = "Core utilities for Python packages"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.10"
 groups = ["main", "dev"]
 files = [
-    {file = "packaging-26.2-py3-none-any.whl", hash = "sha256:5fc45236b9446107ff2415ce77c807cee2862cb6fac22b8a73826d0693b0980e"},
-    {file = "packaging-26.2.tar.gz", hash = "sha256:ff452ff5a3e828ce110190feff1178bb1f2ea2281fa2075aadb987c2fb221661"},
+    {file = "packaging-26.4-py3-none-any.whl", hash = "sha256:81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"},
+    {file = "packaging-26.4.tar.gz", hash = "sha256:c4b671c41ddb9bf26e543c37723610d28fb6bf7affc4da17cf048d419d2c062a"},
 ]
 
 [[package]]
@@ -2418,18 +2418,18 @@ diagrams = ["jinja2", "railroad-diagrams"]
 
 [[package]]
 name = "pyproject-api"
-version = "1.11.0"
+version = "1.14.2"
 description = "API to interact with the python pyproject.toml based projects"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "pyproject_api-1.11.0-py3-none-any.whl", hash = "sha256:860060c8832dce983b5eec6f41c4c43eb3ec06ff7332387a63acdf5ca27b68d8"},
-    {file = "pyproject_api-1.11.0.tar.gz", hash = "sha256:b8807d85a293e6c9f133e6575946fed45f1d42b22d58c780b33aa2421a799549"},
+    {file = "pyproject_api-1.14.2-py3-none-any.whl", hash = "sha256:f7d49ed7cf3ad66c11e1ad329ffedcdbbb19e602d85add8f8b87b231d8df70c2"},
+    {file = "pyproject_api-1.14.2.tar.gz", hash = "sha256:ca518ea59b8640691cda7dbb5ece3f3006c784a468640fc1bfa8cb18c8d9f9b3"},
 ]
 
 [package.dependencies]
-packaging = ">=25"
+packaging = ">=26.3"
 
 [[package]]
 name = "pytest"
@@ -2520,19 +2520,18 @@ six = ">=1.5"
 
 [[package]]
 name = "python-discovery"
-version = "1.5.0"
+version = "1.9.15"
 description = "Python interpreter discovery"
 optional = false
-python-versions = ">=3.8"
+python-versions = ">=3.9"
 groups = ["dev"]
 files = [
-    {file = "python_discovery-1.5.0-py3-none-any.whl", hash = "sha256:70c4fc61b4e7404e44f01d6fc44a715c4d685ca6cea83d295922f05891877c98"},
-    {file = "python_discovery-1.5.0.tar.gz", hash = "sha256:3e014c6327154d3dda27939a9a0dc9c5c000439f1906d3f303b48f984bd2ecef"},
+    {file = "python_discovery-1.9.15-py3-none-any.whl", hash = "sha256:00d778df9a6305af0e7dbbe86a5c383f9e6e7480e847b4d7fa0b7675f4c4a63f"},
+    {file = "python_discovery-1.9.15.tar.gz", hash = "sha256:8d15f34d9132be6d6c9aa3293f46a793341172c5f12aeefd591daa3adcc61d12"},
 ]
 
 [package.dependencies]
-filelock = ">=3.15.4"
-platformdirs = ">=4.3.6,<5"
+filelock = ">=3.16.1"
 
 [[package]]
 name = "python-dotenv"
@@ -3143,14 +3142,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.58.0"
+version = "4.71.0"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
-python-versions = ">=3.10"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "tox-4.58.0-py3-none-any.whl", hash = "sha256:dcae21f5f015f3a67658e35644cce0d1aa0dedcd06f3927f95d84e1717f6cea5"},
-    {file = "tox-4.58.0.tar.gz", hash = "sha256:ab0b126a04dd56bc18e6d216386db09335247f2289b54cf534deb5c4ae3a8d2e"},
+    {file = "tox-4.71.0-py3-none-any.whl", hash = "sha256:5b52bcbec5d7821e76574bdae2b979c2d2da99f88494a8f6971fd9ea7075d8fc"},
+    {file = "tox-4.71.0.tar.gz", hash = "sha256:85ec96088bcbbc02ba08f0c1b412fdb2d23d6e44d4fa6515c1c814d80ff5598c"},
 ]
 
 [package.dependencies]
@@ -3160,8 +3159,8 @@ filelock = ">=3.25"
 packaging = ">=26"
 platformdirs = ">=4.9.4"
 pluggy = ">=1.6"
-pyproject-api = ">=1.10"
-python-discovery = ">=1.4.4"
+pyproject-api = ">=1.12"
+python-discovery = ">=1.9"
 tomli-w = ">=1.2"
 virtualenv = ">=21.1"
 
